@@ -1,0 +1,38 @@
+body {
+            background-color: #ADD8E6;
+        }
+
+        h1 {
+            color: white;
+        }body {
+            font-family: Arial;
+            background-color: #CCCCFF;
+        }
+
+        header {
+            background-color: #003366;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #003366;
+        }
+
+        p {
+            background-color: white;
+            padding: 10px;
+            color: black;
+        }
+
+        ul {
+            background-color: white;
+            padding: 15px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+        }
